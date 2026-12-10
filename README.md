@@ -15,6 +15,9 @@ Desenvolvendo habilidades em infraestrutura, containers, automação e computaç
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code%20101-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 
 ## 🏆 Certificações
 
