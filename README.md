@@ -39,11 +39,6 @@ Oportunidade nas áreas de:
 - Junior SRE
 - Network Automation Engineer
 
-## 📈 Estatísticas GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alexandreWaltrichRocha&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alexandreWaltrichRocha&layout=compact&theme=tokyonight)
 
 ## 🌐 Contato
 
